@@ -1,0 +1,12 @@
+PaulKoi-ULAS - Udon Local Audio Shield
+Version: v0.1.17
+Date: 2026-07-02
+
+Zip layout:
+PaulKoi-ULAS/
+  Runtime/
+  Editor/
+  README.md
+  VERSION.txt
+
+Unzip this archive directly inside a Unity project's Assets folder.
